@@ -16,7 +16,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{
-  background: linear-gradient(180deg, #071025 0%, #07131a 60%);
+  background: linear-gradient(180deg, #d625cd 0%, #2acc60 60%);
   color:#e6eef8;
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing:grayscale;
