@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Mahasiswa Sistem Informasi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#branda">Somaida13</a>
+      <nav class="nav" id="nav">
+        <a href="#branda" class="nav-link">Branda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#kontak" class="nav-link cta">Kontak</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Branda / Hero -->
+    <section id="branda" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <h1>Halo, saya seorang mahasiswa <span>Sistem Informasi</span></h1>
+          <p>Saya tertarik pada pengembangan web, analisis sistem, dan solusi teknologi yang mempermudah pekerjaan.</p>
+          <div class="hero-actions">
+            <a href="#pengalaman" class="btn">Lihat Pengalaman</a>
+            <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="avatar">
+            <!-- Ganti 'avatar.jpg' dengan nama file gambar Anda bila berbeda -->
+            <img src="avatar.jpg" alt="Foto profil" class="avatar-img" />
+          </div>
+          <div class="card-info">
+            <h3>Somaida13</h3>
+            <p>Mahasiswa Sistem Informasi — universitas</p>
+            <div class="skills">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Analisis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section about">
+      <div class="container">
+        <h2 class="section-title reveal">Tentang Saya</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Saya sedang menempuh studi di Program Studi Sistem Informasi. Saat ini fokus pada pengembangan aplikasi web, basis data, dan manajemen proyek TI. Saya gemar mempelajari UX sederhana serta otomasi alur kerja.</p>
+            <ul>
+              <li>Jurusan: Sistem Informasi</li>
+              <li>Status: Mahasiswa</li>
+              <li>Alat: VSCode, Git, Figma (dasar)</li>
+            </ul>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat">
+              <h3>3+</h3>
+              <p>Proyek</p>
+            </div>
+            <div class="stat">
+              <h3>2</h3>
+              <p>Magang / Internship</p>
+            </div>
+            <div class="stat">
+              <h3>90%</h3>
+              <p>Ketelitian</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section id="pengalaman" class="section experience">
+      <div class="container">
+        <h2 class="section-title reveal">Pengalaman</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Asisten Lab</h3>
+            <p class="meta">Universitas — 2024</p>
+            <p>Membantu praktikum mata kuliah basis data dan pengembangan aplikasi sederhana. Mengarahkan mahasiswa dan memperbaiki modul praktikum.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Proyek: Sistem Informasi Akademik (mini)</h3>
+            <p class="meta">Proyek Kuliah — 2023</p>
+            <p>Membuat prototype sistem sederhana untuk manajemen data mahasiswa dan laporan menggunakan HTML/CSS/JS dan SQLite untuk demo.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Magang (Part-time)</h3>
+            <p class="meta">Perusahaan Lokal — 2022</p>
+            <p>Melakukan QA dasar, dokumentasi proses, dan membantu tim TI dalam mempersiapkan laporan sistem.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section contact">
+      <div class="container">
+        <h2 class="section-title reveal">Kontak</h2>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form reveal" onsubmit="return false;">
+            <label>
+              Nama
+              <input type="text" id="name" placeholder="Nama Anda" required />
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Pesan
+              <textarea id="message" rows="4" placeholder="Tulis pesan..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn" id="sendBtn">Kirim Pesan</button>
+              <button class="btn btn-outline" type="reset">Reset</button>
+            </div>
+            <p class="note">Form ini demo — tambahkan backend agar pesan tersimpan atau terkirim.</p>
+          </form>
+
+          <div class="contact-info reveal">
+            <h3>Atau temui saya di</h3>
+            <p>Email: <a href="mailto:email@contoh.com">email@contoh.com</a></p>
+            <p>LinkedIn: <a href="#" target="_blank" rel="noopener">linkedin.com/in/somaida13</a></p>
+            <div class="socials">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Somaida13 — Mahasiswa Sistem Informasi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
